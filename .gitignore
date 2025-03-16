@@ -1,0 +1,49 @@
+# PHP
+vendor/
+composer.lock
+*.cache
+*.log
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Config files with sensitive data
+config/db_config.php
+db_config.php
+user_db_config.php
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build/Generated files
+repomix-output.txt
+
+# User uploads
+uploads/*
+!uploads/.gitkeep
+images/products/*
+!images/products/.gitkeep
+
+# User data
+*.txt
+!README.txt
+
+# Temporary files
+*.tmp
+*.bak
+
